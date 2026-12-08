@@ -1,2 +1,2 @@
 > *"baby, its pord outside"*
-![xkcd](https://xkcd-readme.vercel.app/api)
+> ![Machine Learning](https://imgs.xkcd.com/comics/machine_learning.png)
