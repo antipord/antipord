@@ -3,4 +3,4 @@
 
 ![Machine Learning](https://imgs.xkcd.com/comics/machine_learning.png)
 
-[![Sugar on My Tongue - Tyler, The Creator](https://youtube.com)](https://www.youtube.com/watch?v=ljHdccyQbT4)
+[![Spotify](https://shields.io)](https://open.spotify.com/track/6xV7Be6XEvkSnighmh2Tzj)
