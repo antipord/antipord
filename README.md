@@ -1,6 +1,6 @@
 > *"baby, its pord outside"*
 
 
-![Machine Learning](https://imgs.xkcd.com/comics/machine_learning.png)
+![AI-Box Experiment](https://imgs.xkcd.com/comics/ai_box_experiment.png)
 
 *1-800*
